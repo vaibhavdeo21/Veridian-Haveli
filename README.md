@@ -119,14 +119,93 @@ veridian-haveli/
 │   ├── models/           # MongoDB Schemas (User, Booking, Room)
 │   ├── routes/           # Express API endpoints (auth, bookings, etc.)
 │   └── server.js         # Entry point & DB connection
-└── frontend/
-    ├── src/
-    │   ├── components/   # Reusable UI (StayCards, Modals, Headers)
-    │   │   └── admin/    # Admin-specific dashboard components
-    │   ├── context/      # Global state management
-    │   ├── pages/        # Main views (Home, Booking, UserProfile, Admin)
-    │   └── App.jsx       # Routing & Context Providers
+├── frontend/
+│   └── src/
+│       ├── components/   # Reusable UI (StayCards, Modals, Headers)
+│       │   └── admin/    # Admin-specific dashboard components
+│       ├── context/      # Global state management
+│       ├── pages/        # Main views (Home, Booking, UserProfile, Admin)
+│       └── App.jsx       # Routing & Context Providers
+└── screenshots/          # Feature walkthrough screenshots
 ```
+
+---
+
+## 📸 Application Screenshots
+
+### 🏛️ Public & Guest Experience
+
+#### 1. Heritage Sanctuary Hero & Navigation
+![Home Hero](./screenshots/01_home_hero.png)
+
+#### 2. Residences & Chambers Showcase
+![Suites & Accommodations](./screenshots/02_home_suites_accommodations.png)
+
+#### 3. Fine Dining at Veridian
+![Dining Cuisine](./screenshots/03_home_dining_cuisine.png)
+
+#### 4. Amenities & Spaces Gallery
+![Amenities Gallery](./screenshots/04_home_amenities_gallery.png)
+
+#### 5. Guest Account Registration
+![Guest Register](./screenshots/05_guest_register.png)
+
+#### 6. Authentication Portal (JWT & Google OAuth)
+![Login Page](./screenshots/06_login_page.png)
+
+---
+
+### 🛎️ Multi-Step Suite Booking Engine
+
+#### 7. Step 1 — Real-Time Suite Selection & Stay Itinerary
+![Booking Step 1 Suites](./screenshots/07_booking_step1_suites.png)
+
+#### 8. Step 2 — Guest Registry & Special Preferences
+![Booking Step 2 Guest Info](./screenshots/08_booking_step2_guest_info.png)
+
+#### 9. Step 3 — Folio Review, 5% Heritage Reward, 18% GST & Settlement Modes
+![Booking Step 3 Payment Review](./screenshots/09_booking_step3_payment_review.png)
+
+---
+
+### 🍽️ In-Room Dining & Guest Folio
+
+#### 10. Verified Resident Culinary Service & Tray Billing
+![In-Room Dining Menu & Cart](./screenshots/10_in_room_dining_menu_cart.png)
+
+#### 11. Room-Service Order Confirmation Modal
+![In-Room Dining Order Confirmed](./screenshots/11_in_room_dining_order_confirmed.png)
+
+#### 12. Guest Residency History (In-Residence, Future Reservations & Self-Service Cancel, Past Stays)
+![Guest Profile Stays & Folio](./screenshots/12_guest_profile_stays_folio.png)
+
+#### 13. Folio Security & Identity Settings
+![Guest Profile Security](./screenshots/13_guest_profile_security_identity.png)
+
+---
+
+### 🛡️ Admin Management Console
+
+#### 14. Admin Dashboard — KPIs, 7-Day Revenue Growth & Daily Guest Volume
+![Admin Dashboard Analytics](./screenshots/14_admin_dashboard_analytics.png)
+
+#### 15. Suite Inventory Control (Available, Booked & Maintenance)
+![Admin Suite Inventory](./screenshots/15_admin_suite_inventory.png)
+
+#### 16. Front Desk Walk-In / Offline Booking
+![Admin Desk Booking](./screenshots/16_admin_desk_booking.png)
+
+#### 17. Active Room Service Orders Ledger
+![Admin Room Service Orders](./screenshots/17_admin_room_service_orders.png)
+
+#### 18. Resident Ledger, Search & PDF Export
+![Admin Guest Ledger](./screenshots/18_admin_guest_ledger.png)
+
+#### 19. Individual Guest Folio — Smart Room Allocation, GST Breakdown & ID Archiving
+![Admin Customer Folio Detail](./screenshots/19_admin_customer_folio_detail.png)
+
+#### 20. Digital Gastronomy Menu Curator (Breakfast, Lunch, Dinner & Drinks)
+![Admin Update Menu](./screenshots/20_admin_update_menu.png)
 
 ---
 
